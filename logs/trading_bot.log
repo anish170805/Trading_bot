@@ -1,0 +1,68 @@
+2026-07-02 08:55:49,784 | INFO | POST REQUEST
+2026-07-02 08:55:49,784 | INFO | URL: https://testnet.binancefuture.com/fapi/v1/order
+2026-07-02 08:55:49,784 | INFO | PARAMS: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1782962731444, 'recvWindow': 5000, 'signature': '246c69f9140ebad85f9f2a31890e914554c2441e576fb71bef74c36874a78593'}
+2026-07-02 08:55:50,497 | INFO | RESPONSE: {'orderId': 18389582147, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'WkrrlL0ZRuMFFUgaYmtvDH', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782962732156}
+2026-07-02 08:56:20,997 | INFO | POST REQUEST
+2026-07-02 08:56:20,999 | INFO | URL: https://testnet.binancefuture.com/fapi/v1/order
+2026-07-02 08:56:21,000 | INFO | PARAMS: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1782962762657, 'recvWindow': 5000, 'signature': '354dc0190f34d36d3316f3c706a58d8146fb5ccb195a36bbd74b9c92e0255533'}
+2026-07-02 08:56:21,754 | INFO | RESPONSE: {'orderId': 18389652794, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '9nW7mLGU7sq7vuPps0zCd4', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782962763413}
+2026-07-02 08:56:38,216 | INFO | POST REQUEST
+2026-07-02 08:56:38,216 | INFO | URL: https://testnet.binancefuture.com/fapi/v1/order
+2026-07-02 08:56:38,216 | INFO | PARAMS: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'timeInForce': 'GTC', 'quantity': 0.001, 'price': 50000.0, 'timestamp': 1782962779881, 'recvWindow': 5000, 'signature': '54b93b3b5e4cf1c7a4d5e5f409b70ebb3d7a4dbda505b60a741c7a8a73e4e9f1'}
+2026-07-02 08:56:39,005 | INFO | RESPONSE: {'orderId': 18389701720, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'HXiAhf5Nn5Svf9cIuUfRQP', 'price': '50000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782962780667}
+2026-07-02 08:56:52,967 | INFO | POST REQUEST
+2026-07-02 08:56:52,967 | INFO | URL: https://testnet.binancefuture.com/fapi/v1/order
+2026-07-02 08:56:52,981 | INFO | PARAMS: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'timeInForce': 'GTC', 'quantity': 0.001, 'price': 200000.0, 'timestamp': 1782962794634, 'recvWindow': 5000, 'signature': '5330ede77cb0edf6891d49311c27504fda350de1315ae2207882915584435d85'}
+2026-07-02 08:56:53,750 | INFO | RESPONSE: {'orderId': 18389764982, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'JzdPdCAEXjsPdN1goA33TZ', 'price': '200000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782962795417}
+2026-07-02 09:34:49,349 | INFO | POST REQUEST
+2026-07-02 09:34:49,358 | INFO | URL: https://testnet.binancefuture.com/fapi/v1/order
+2026-07-02 09:34:49,358 | INFO | PARAMS: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1782965070953, 'recvWindow': 5000, 'signature': '601e6f815cd6e0e08eb144a515511794506272298902bc31d575ae7de8bf8b24'}
+2026-07-02 09:34:50,123 | INFO | RESPONSE: {'orderId': 18396280379, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'VzjA4QGhiEpX3CeVFjtnUy', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782965071727}
+2026-07-02 09:37:01,089 | INFO | POST REQUEST
+2026-07-02 09:37:01,089 | INFO | URL: https://testnet.binancefuture.com/fapi/v1/order
+2026-07-02 09:37:01,089 | INFO | PARAMS: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'timeInForce': 'GTC', 'quantity': 0.001, 'price': 15000.0, 'timestamp': 1782965202690, 'recvWindow': 5000, 'signature': '58c4dc02895ed82017ea169a066884b061605ae3b1c10299d9c8a72283f30c23'}
+2026-07-02 09:37:01,806 | INFO | RESPONSE: {'code': -4164, 'msg': "Order's notional must be no smaller than 50 (unless you choose reduce only)."}
+2026-07-02 09:38:11,383 | INFO | POST REQUEST
+2026-07-02 09:38:11,383 | INFO | URL: https://testnet.binancefuture.com/fapi/v1/order
+2026-07-02 09:38:11,383 | INFO | PARAMS: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 0.001, 'price': 50000.0, 'stopPrice': 50500.0, 'timeInForce': 'GTC', 'timestamp': 1782965272971, 'recvWindow': 5000, 'signature': '5f77dc6ed1084a3893295fec2e5a1ee151877b8bf4cf594c14fc908e0b150532'}
+2026-07-02 09:38:12,305 | INFO | RESPONSE: {'code': -4120, 'msg': 'Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.'}
+2026-07-02 11:06:59,212 | INFO | ==================================================
+2026-07-02 11:06:59,212 | INFO | POST REQUEST
+2026-07-02 11:06:59,212 | INFO | Endpoint : /fapi/v1/order
+2026-07-02 11:06:59,212 | INFO | Params   : {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1782970600790, 'recvWindow': 5000, 'signature': '30e0ab834df60e306110ca9b7b4765c134f3d7c1a647a524fd38f394e384d0eb'}
+2026-07-02 11:06:59,212 | INFO | ==================================================
+2026-07-02 11:06:59,862 | INFO | ==================================================
+2026-07-02 11:06:59,862 | INFO | API RESPONSE
+2026-07-02 11:06:59,862 | INFO | {'orderId': 18411833632, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'liPZwo9EW7pQ5rLiRIzdpc', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782970601454}
+2026-07-02 11:06:59,862 | INFO | ==================================================
+2026-07-02 11:10:54,257 | INFO | ==================================================
+2026-07-02 11:10:54,269 | INFO | POST REQUEST
+2026-07-02 11:10:54,269 | INFO | Endpoint : /fapi/v1/order
+2026-07-02 11:10:54,269 | INFO | Params   : {'symbol': 'USDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 90.0, 'timestamp': 1782970835835, 'recvWindow': 5000, 'signature': '618dfe4e9126341aa3c4aee925e4bc7d3b53089b5be577e95bb7128072ce4ce7'}
+2026-07-02 11:10:54,269 | INFO | ==================================================
+2026-07-02 11:10:54,819 | ERROR | ==================================================
+2026-07-02 11:10:54,819 | ERROR | BINANCE API ERROR
+2026-07-02 11:10:54,819 | ERROR | HTTP Status : 400
+2026-07-02 11:10:54,819 | ERROR | Error Code  : -1121
+2026-07-02 11:10:54,819 | ERROR | Message     : Invalid symbol.
+2026-07-02 11:10:54,819 | ERROR | ==================================================
+2026-07-02 11:11:50,554 | INFO | ==================================================
+2026-07-02 11:11:50,554 | INFO | POST REQUEST
+2026-07-02 11:11:50,554 | INFO | Endpoint : /fapi/v1/order
+2026-07-02 11:11:50,554 | INFO | Params   : {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 20.0, 'timestamp': 1782970892105, 'recvWindow': 5000, 'signature': '075f2713579e30298ef7076d5c0e09cfabf137eca8896bdea13ddc13e4e39dfd'}
+2026-07-02 11:11:50,554 | INFO | ==================================================
+2026-07-02 11:11:51,110 | ERROR | ==================================================
+2026-07-02 11:11:51,110 | ERROR | BINANCE API ERROR
+2026-07-02 11:11:51,110 | ERROR | HTTP Status : 400
+2026-07-02 11:11:51,110 | ERROR | Error Code  : -2019
+2026-07-02 11:11:51,110 | ERROR | Message     : Margin is insufficient.
+2026-07-02 11:11:51,110 | ERROR | ==================================================
+2026-07-02 11:12:20,430 | INFO | ==================================================
+2026-07-02 11:12:20,430 | INFO | POST REQUEST
+2026-07-02 11:12:20,430 | INFO | Endpoint : /fapi/v1/order
+2026-07-02 11:12:20,430 | INFO | Params   : {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1782970922001, 'recvWindow': 5000, 'signature': 'c16ecb2e16faedf2b09e7bbd70fc1587332d827aaed42112833a4ec9d677a333'}
+2026-07-02 11:12:20,430 | INFO | ==================================================
+2026-07-02 11:12:20,955 | INFO | ==================================================
+2026-07-02 11:12:20,955 | INFO | API RESPONSE
+2026-07-02 11:12:20,955 | INFO | {'orderId': 18412702300, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '0WxzKqaS5XAInQPyt1EBbe', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782970922541}
+2026-07-02 11:12:20,955 | INFO | ==================================================
